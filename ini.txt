@@ -1,1 +1,4 @@
 https://github.com/<your-github-username>/oaqjp-final-project-emb-ai/blob/main/EmotionDetection/__init__.py
+"""Package initializer for the EmotionDetection module."""
+
+from . import emotion_detection
